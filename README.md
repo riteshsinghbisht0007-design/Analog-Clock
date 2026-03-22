@@ -1,4 +1,4 @@
-# 🕒 Analog Clock (HTML & CSS)
+# 🕒 Analog Clock (HTML , CSS & JS)
 
 This project is a simple Analog Clock created using pure HTML and CSS and JS. It demonstrates how to use CSS positioning, transforms, and animations to replicate a real-time clock interface.
 
